@@ -1,0 +1,11 @@
+# 빌드 산출물
+server_bin
+cli_client
+gui_client
+*.o
+# 서버 실행 중 생성되는 데이터 (계정/업로드 파일)
+serverdata/
+# 편집기/OS
+*.swp
+.vscode/
+__pycache__/
